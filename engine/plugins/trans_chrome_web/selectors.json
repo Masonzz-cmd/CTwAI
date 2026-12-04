@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "targets": {
+    "google_ai_studio": {
+      "url": "https://aistudio.google.com/prompts/new_chat",
+      "login_check_selectors": [
+        "a[href*='accounts.google.com']",
+        "button:has-text('Sign in')",
+        "input[type='email']",
+        "form[action*='signin']"
+      ],
+      "captcha_selectors": [
+        "iframe[src*='recaptcha']",
+        "iframe[src*='hcaptcha']",
+        "div.g-recaptcha",
+        "[data-sitekey]"
+      ],
+      "dismiss_popups": [
+        "button:has-text('Got it')",
+        "button:has-text('Dismiss')",
+        "button:has-text('I agree')",
+        "button[aria-label='Close']"
+      ],
+      "prompt_input": [
+        "textarea[aria-label*='prompt']",
+        "textarea[placeholder*='Type something']",
+        "div[contenteditable='true']"
+      ],
+      "submit_button": [
+        "button[aria-label='Run']",
+        "button:has-text('Run')",
+        "button[type='submit']"
+      ],
+      "generating_indicator": [
+        "button:has-text('Stop')",
+        "button[aria-label*='Stop']"
+      ],
+      "response_blocks": [
+        "ms-chat-turn[data-turn-role='Model']",
+        ".model-response-text",
+        "[data-message-author-role='model']"
+      ]
+    },
+    "gemini_web": {
+      "url": "https://gemini.google.com/app",
+      "login_check_selectors": [
+        "a[href*='accounts.google.com']",
+        "button:has-text('Sign in')"
+      ],
+      "captcha_selectors": [
+        "iframe[src*='recaptcha']",
+        "div.g-recaptcha"
+      ],
+      "dismiss_popups": [
+        "button:has-text('Got it')",
+        "button:has-text('Dismiss')",
+        "button[aria-label='Close']"
+      ],
+      "prompt_input": [
+        "div.ql-editor[contenteditable='true']",
+        "div[contenteditable='true'][role='textbox']"
+      ],
+      "submit_button": [
+        "button[aria-label='Send message']",
+        "button.send-button"
+      ],
+      "generating_indicator": [
+        "button[aria-label='Stop response']",
+        "button:has-text('Stop')"
+      ],
+      "response_blocks": [
+        "model-response .markdown",
+        "message-content .markdown"
+      ]
+    }
+  }
+}

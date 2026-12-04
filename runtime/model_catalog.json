@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-29",
+  "verification_policy": "NEVER commit fabricated SHA-256 checksums. Every entry remains sha256=null and verified=false until an operator downloads the official upstream artifact on Windows, computes its SHA-256 via `Get-FileHash -Algorithm SHA256 <file>`, confirms the upstream license, and flips `verified` to true.",
+  "models": [
+    {
+      "model_id": "uvr_mdx_inst_hq_3",
+      "name": "UVR-MDX-NET-Inst_HQ_3 ONNX Vocal Splitter",
+      "url": "https://github.com/TRvlvr/model_repo/releases/download/all_public_uvr_models/UVR-MDX-NET-Inst_HQ_3.onnx",
+      "size_bytes": null,
+      "sha256": null,
+      "verified": false,
+      "target_dir": "audio_separator",
+      "filename": "UVR-MDX-NET-Inst_HQ_3.onnx",
+      "license_id": "vocal.audio_separator"
+    },
+    {
+      "model_id": "supertonic_onnx_vi_base",
+      "name": "Supertonic ONNX Offline TTS Weights",
+      "url": "https://huggingface.co/Supertone/supertonic/resolve/main/onnx/tts.onnx",
+      "size_bytes": null,
+      "sha256": null,
+      "verified": false,
+      "target_dir": "supertonic_onnx",
+      "filename": "tts.onnx",
+      "license_id": "tts.supertonic_onnx"
+    },
+    {
+      "model_id": "faster_whisper_medium_ct2",
+      "name": "Faster-Whisper Medium CTranslate2",
+      "url": "https://huggingface.co/Systran/faster-whisper-medium/resolve/main/model.bin",
+      "size_bytes": null,
+      "sha256": null,
+      "verified": false,
+      "target_dir": "faster_whisper/medium",
+      "filename": "model.bin",
+      "license_id": "asr.faster_whisper"
+    },
+    {
+      "model_id": "vsr_lama_big",
+      "name": "LaMa Big Hardsub Inpainting Weights",
+      "url": "https://github.com/enesmsahin/simple-lama-inpainting/releases/download/v0.1.0/big-lama.pt",
+      "size_bytes": null,
+      "sha256": null,
+      "verified": false,
+      "target_dir": "vsr_inpaint",
+      "filename": "big-lama.pt",
+      "license_id": "cleaner.vsr_inpaint"
+    },
+    {
+      "model_id": "vieneu_tts_03b_personal",
+      "name": "VieNeu-TTS 0.3B Weights (CC-BY-NC-4.0 Personal Only)",
+      "url": "https://huggingface.co/pnnbao-ump/VieNeu-TTS-0.3B/resolve/main/model.onnx",
+      "size_bytes": null,
+      "sha256": null,
+      "verified": false,
+      "target_dir": "vieneu_tts_03b",
+      "filename": "model.onnx",
+      "license_id": "tts.vieneu_03b"
+    }
+  ]
+}

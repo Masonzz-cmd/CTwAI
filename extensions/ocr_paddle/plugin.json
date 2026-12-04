@@ -1,0 +1,17 @@
+{
+  "plugin_id": "ocr.paddle",
+  "name": "PaddleOCR Subprocess Extension",
+  "version": "1.0.0",
+  "execution_mode": "SUBPROCESS_VENV",
+  "venv_python": ".venv/Scripts/python.exe",
+  "venv_python_posix": ".venv/bin/python",
+  "worker_script": "worker.py",
+  "shutdown_timeout_s": 5.0,
+  "code_license_spdx": "Apache-2.0",
+  "weights_license_spdx": "Apache-2.0",
+  "commercial_ok": true,
+  "license_verified": false,
+  "env": {
+    "DISABLE_MODEL_SOURCE_CHECK": "True"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "AutoDub Studio",
+  "description": "Windows 10/11 desktop video translation and dubbing automation workbench built on a 9-stage cached pipeline with 2-lock license compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

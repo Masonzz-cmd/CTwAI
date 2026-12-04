@@ -1,0 +1,13 @@
+[LƯU Ý / TEMPLATE NOTICE]
+Đây chỉ là bản tóm tắt mẫu phục vụ kiểm tra cấu trúc tuân thủ.
+TRƯỚC KHI PHÁT HÀNH THƯƠNG MẠI (AUTODUB_EDITION=commercial), BẮT BUỘC thay thế toàn bộ
+tệp này bằng nguyên văn tệp LICENSE / NOTICE chính thức từ kho lưu trữ gốc (upstream).
+========================================================================================
+
+Google GenAI SDK & OpenAI-Compatible API Compliance Notice
+==========================================================
+Component: google-genai (Apache-2.0) / openai Python SDK (Apache-2.0)
+API Service Terms: Commercial-API (subject to provider Terms of Service)
+
+Audit requirement: Include Apache-2.0 license text for installed SDKs and verify
+commercial API Terms of Service before enabling license_verified=true.

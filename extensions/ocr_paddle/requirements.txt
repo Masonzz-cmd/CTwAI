@@ -1,0 +1,9 @@
+# Isolated dependencies for extensions/ocr_paddle/.venv
+# NEVER install these packages into the core AutoDub Studio engine venv.
+# For NVIDIA GPU acceleration on Windows, install paddlepaddle-gpu from the
+# official PaddlePaddle CUDA index via scripts/setup_ocr_paddle_venv.ps1 -Gpu.
+paddlepaddle>=2.6.2,<3.0.0
+paddleocr>=2.7.3,<3.0.0
+opencv-python-headless>=4.9.0,<5.0.0
+rapidfuzz>=3.6.0,<4.0.0
+numpy>=1.26.0,<2.0.0

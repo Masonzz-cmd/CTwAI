@@ -1,0 +1,15 @@
+[LƯU Ý / TEMPLATE NOTICE]
+Đây chỉ là bản tóm tắt mẫu phục vụ kiểm tra cấu trúc tuân thủ.
+TRƯỚC KHI PHÁT HÀNH THƯƠNG MẠI (AUTODUB_EDITION=commercial), BẮT BUỘC thay thế toàn bộ
+tệp này bằng nguyên văn tệp LICENSE / NOTICE chính thức từ kho lưu trữ gốc (upstream).
+========================================================================================
+
+VieNeu-TTS v2 Turbo / v3 Upstream Audit Notice
+==============================================
+Component: VieNeu-TTS v2 Turbo / v3 (distinct from VieNeu-TTS 0.3B CC-BY-NC-4.0)
+Code License: Apache-2.0
+Weights License: UNVERIFIED-UPSTREAM
+
+Audit requirement: Inspect upstream repository LICENSE for the exact v2 Turbo/v3
+checkpoint directly before changing license_verified to true. Never confuse with
+VieNeu-TTS 0.3B (CC-BY-NC-4.0), which is permanently non-commercial.

@@ -1,0 +1,51 @@
+{
+  "name": "power",
+  "description": "High-VRAM workstation profile for GPUs with 12 GB VRAM or more.",
+  "vram_range_gb": {
+    "min": 12,
+    "max": null
+  },
+  "asr": {
+    "engine": "asr.faster_whisper",
+    "model_size": "large-v3",
+    "device": "cuda",
+    "compute_type": "float16",
+    "vad_filter": true
+  },
+  "translate": {
+    "engine": "translate.llm_api",
+    "mode": "standard",
+    "batch_size": 30,
+    "two_pass": true
+  },
+  "review": {
+    "enabled": true
+  },
+  "separate": {
+    "enabled": true,
+    "engine": "vocal.audio_separator",
+    "device": "cuda"
+  },
+  "tts": {
+    "engine": "tts.supertonic_onnx",
+    "device": "cuda",
+    "concurrency": 6
+  },
+  "align": {
+    "min_speed_ratio": 0.92,
+    "max_speed_ratio": 1.25,
+    "trim_silence": true,
+    "loudnorm_i": -16.0
+  },
+  "inpaint": {
+    "engine": "cleaner.vsr_inpaint",
+    "method": "lama",
+    "enabled": false
+  },
+  "compose": {
+    "engine": "renderer.ffmpeg",
+    "quality_preset": "quality",
+    "burn_subtitles": true,
+    "audio_bitrate": "256k"
+  }
+}

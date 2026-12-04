@@ -1,0 +1,14 @@
+[LƯU Ý / TEMPLATE NOTICE]
+Đây chỉ là bản tóm tắt mẫu phục vụ kiểm tra cấu trúc tuân thủ.
+TRƯỚC KHI PHÁT HÀNH THƯƠNG MẠI (AUTODUB_EDITION=commercial), BẮT BUỘC thay thế toàn bộ
+tệp này bằng nguyên văn tệp LICENSE / NOTICE chính thức từ kho lưu trữ gốc (upstream).
+========================================================================================
+
+Supertonic ONNX Offline TTS Compliance Notice
+=============================================
+Component: Supertonic ONNX Runtime & TTS Weights
+Code License: MIT
+Weights License: MIT (checkpoint-specific — verify exact release artifact)
+
+Audit requirement: Verify exact checkpoint LICENSE and SHA-256 checksum inside
+runtime/model_catalog.json before setting license_verified=true.

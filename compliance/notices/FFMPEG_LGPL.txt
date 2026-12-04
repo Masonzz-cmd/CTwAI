@@ -1,0 +1,17 @@
+[LƯU Ý / TEMPLATE NOTICE]
+Đây chỉ là bản tóm tắt mẫu phục vụ kiểm tra cấu trúc tuân thủ.
+TRƯỚC KHI PHÁT HÀNH THƯƠNG MẠI (AUTODUB_EDITION=commercial), BẮT BUỘC thay thế toàn bộ
+tệp này bằng nguyên văn tệp LICENSE / NOTICE chính thức từ kho lưu trữ gốc (upstream).
+========================================================================================
+
+FFmpeg LGPL 2.1+ Compliance Notice
+==================================
+AutoDub Studio invokes FFmpeg and FFprobe strictly as external subprocesses
+(shell=False). Commercial distributions MUST bundle an LGPL-only FFmpeg build
+compiled WITHOUT --enable-gpl, --enable-libx264, or --enable-libx265, and must
+use hardware H.264 encoders (NVENC/QSV/AMF) or libopenh264.
+
+Upstream project: https://ffmpeg.org/
+License: LGPL-2.1-or-later
+Audit requirement: Verify `ffmpeg -version` does NOT contain `--enable-gpl`
+before flipping `license_verified` to true in third_party_licenses.json.

@@ -1,0 +1,19 @@
+{
+  "plugin_id": "cleaner.vsr_inpaint",
+  "name": "VSR Inpaint Extension (STTN / LaMa)",
+  "version": "1.0.0",
+  "execution_mode": "SUBPROCESS_VENV",
+  "venv_python": ".venv/Scripts/python.exe",
+  "venv_python_posix": ".venv/bin/python",
+  "worker_script": "worker.py",
+  "shutdown_timeout_s": 5.0,
+  "code_license_spdx": "Apache-2.0",
+  "weights_license_spdx": "Apache-2.0",
+  "commercial_ok": true,
+  "license_verified": false,
+  "supported_methods": ["sttn", "lama", "propainter"],
+  "commercial_blocked_methods": ["propainter"],
+  "env": {
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+  }
+}

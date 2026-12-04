@@ -1,0 +1,15 @@
+[LƯU Ý / TEMPLATE NOTICE]
+Đây chỉ là bản tóm tắt mẫu phục vụ kiểm tra cấu trúc tuân thủ.
+TRƯỚC KHI PHÁT HÀNH THƯƠNG MẠI (AUTODUB_EDITION=commercial), BẮT BUỘC thay thế toàn bộ
+tệp này bằng nguyên văn tệp LICENSE / NOTICE chính thức từ kho lưu trữ gốc (upstream).
+========================================================================================
+
+VSR Inpaint Extension (STTN / LaMa) Compliance Notice
+=====================================================
+Component: STTN / LaMa hardsub inpainting (isolated extensions/cleaner_vsr_inpaint/.venv)
+Code License: Apache-2.0
+Weights License: Apache-2.0
+
+WARNING: ProPainter carries NTU-S-Lab-1.0-NC (Non-Commercial) and MUST be
+excluded from commercial distributions and blocked at runtime whenever
+AUTODUB_EDITION=commercial.

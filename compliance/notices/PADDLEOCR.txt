@@ -1,0 +1,15 @@
+[LƯU Ý / TEMPLATE NOTICE]
+Đây chỉ là bản tóm tắt mẫu phục vụ kiểm tra cấu trúc tuân thủ.
+TRƯỚC KHI PHÁT HÀNH THƯƠNG MẠI (AUTODUB_EDITION=commercial), BẮT BUỘC thay thế toàn bộ
+tệp này bằng nguyên văn tệp LICENSE / NOTICE chính thức từ kho lưu trữ gốc (upstream).
+========================================================================================
+
+PaddleOCR Subprocess Extension Compliance Notice
+================================================
+Component: PaddlePaddle / PaddleOCR (isolated extensions/ocr_paddle/.venv)
+Code License: Apache-2.0
+Weights License: Apache-2.0
+
+Audit requirement: Retain upstream Apache-2.0 NOTICE and LICENSE texts alongside
+any commercial distribution bundling PaddleOCR weights before setting
+license_verified=true.

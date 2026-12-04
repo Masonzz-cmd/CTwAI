@@ -1,0 +1,15 @@
+[LƯU Ý / TEMPLATE NOTICE]
+Đây chỉ là bản tóm tắt mẫu phục vụ kiểm tra cấu trúc tuân thủ.
+TRƯỚC KHI PHÁT HÀNH THƯƠNG MẠI (AUTODUB_EDITION=commercial), BẮT BUỘC thay thế toàn bộ
+tệp này bằng nguyên văn tệp LICENSE / NOTICE chính thức từ kho lưu trữ gốc (upstream).
+========================================================================================
+
+Faster-Whisper & Silero VAD Compliance Notice
+=============================================
+Component: faster-whisper (CTranslate2 + Whisper) & Silero VAD
+Code License: MIT
+Weights License: MIT (OpenAI Whisper / Silero VAD — audit exact checkpoint)
+
+Audit requirement: Inspect installed faster-whisper, CTranslate2, and downloaded
+Whisper model LICENSE files before setting license_verified=true for commercial
+distribution.

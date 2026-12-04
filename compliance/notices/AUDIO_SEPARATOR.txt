@@ -1,0 +1,14 @@
+[LƯU Ý / TEMPLATE NOTICE]
+Đây chỉ là bản tóm tắt mẫu phục vụ kiểm tra cấu trúc tuân thủ.
+TRƯỚC KHI PHÁT HÀNH THƯƠNG MẠI (AUTODUB_EDITION=commercial), BẮT BUỘC thay thế toàn bộ
+tệp này bằng nguyên văn tệp LICENSE / NOTICE chính thức từ kho lưu trữ gốc (upstream).
+========================================================================================
+
+Audio Separator (ONNX Vocal Split) Compliance Notice
+====================================================
+Component: python-audio-separator & ONNX MDX-Net weights
+Code License: MIT
+Weights License: MIT (per-model verification required, e.g. UVR-MDX-NET-Inst_HQ_3)
+
+Audit requirement: Verify exact checkpoint LICENSE and SHA-256 in
+runtime/model_catalog.json before setting license_verified=true.

@@ -1,0 +1,51 @@
+{
+  "name": "light",
+  "description": "Low-VRAM or CPU-only profile for GPUs under 6 GB VRAM.",
+  "vram_range_gb": {
+    "min": 0,
+    "max": 6
+  },
+  "asr": {
+    "engine": "asr.faster_whisper",
+    "model_size": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "vad_filter": true
+  },
+  "translate": {
+    "engine": "translate.llm_api",
+    "mode": "standard",
+    "batch_size": 12,
+    "two_pass": true
+  },
+  "review": {
+    "enabled": true
+  },
+  "separate": {
+    "enabled": false,
+    "engine": "vocal.audio_separator",
+    "device": "cpu"
+  },
+  "tts": {
+    "engine": "tts.supertonic_onnx",
+    "device": "cpu",
+    "concurrency": 2
+  },
+  "align": {
+    "min_speed_ratio": 0.9,
+    "max_speed_ratio": 1.35,
+    "trim_silence": true,
+    "loudnorm_i": -16.0
+  },
+  "inpaint": {
+    "engine": "inpaint.ffmpeg",
+    "method": "boxblur",
+    "enabled": false
+  },
+  "compose": {
+    "engine": "renderer.ffmpeg",
+    "quality_preset": "fast",
+    "burn_subtitles": true,
+    "audio_bitrate": "192k"
+  }
+}
